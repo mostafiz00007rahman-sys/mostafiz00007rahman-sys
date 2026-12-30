@@ -1,16 +1,22 @@
-## Hi there 👋
+# Mostafizur Rahman — AI Website Designer
 
-<!--
-**mostafiz00007rahman-sys/mostafiz00007rahman-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build premium websites for local businesses — fast, modern, and designed to turn visitors into customers. **Starting at $45.**
 
-Here are some ideas to get you started:
+🌐 **Portfolio:** https://mostafiz00007rahman-sys.github.io/
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Services
+
+- Premium business websites for local businesses
+- AI-powered website design
+- Landing pages that convert visitors into customers
+- UI/UX design
+- Portfolio websites
+- Website redesigns
+
+## Work with me
+
+- 💼 **Fiverr:** https://www.fiverr.com/mdmostafiz196
+- 🔗 **LinkedIn:** https://www.linkedin.com/in/mostafizur-rahman-rahat/
+- 💬 **WhatsApp:** https://wa.me/8801873687528
+
+📩 Message me on WhatsApp or Fiverr to start your website today — starting at just $45.
